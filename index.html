@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Army Quiz ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="startScreen">
+  <div class="start-box">
+    <div class="start-decoration">🎀 ♡ 🧸</div>
+
+    <h1>Our Little Quiz</h1>
+
+    <p>A tiny journey to know each other better ✨</p>
+
+    <button id="startBtn">
+      Start Our Little Quiz ♡
+    </button>
+
+    <span class="start-note">A little something made with love ♡</span>
+  </div>
+</div>
+
+<audio id="quizMusic" loop preload="auto">
+  <source src="./song.mp3" type="audio/mpeg">
+</audio>
+
+  <main class="page">
+
+    <div class="quiz-card">
+
+      <div class="top-label">A QUIZ ABOUT US ♡</div>
+
+      <div class="bow">🎀</div>
+
+      <h1>Question</h1>
+      <p class="subtitle">Let's get to know you!</p>
+      
+      <div class="progress-section">
+        <span id="questionCount">01 / 22</span>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="question-badge" id="questionBadge">
+        QUESTION 01
+      </div>
+
+      <h2 id="questionText">Your question will appear here ♡</h2>
+
+      <p class="instruction" id="instruction">
+        Choose one or write your own ♡
+      </p>
+
+      <div class="options" id="options">
+        <button class="option" data-option="0">
+          <span class="option-emoji">🌷</span>
+          <span>Option 1</span>
+        </button>
+
+        <button class="option" data-option="1">
+          <span class="option-emoji">🧸</span>
+          <span>Option 2</span>
+        </button>
+      </div>
+
+      <div class="custom-answer">
+        <span>✎</span>
+        <input
+          type="text"
+          id="customAnswer"
+          placeholder="Type your answer here..."
+        >
+      </div>
+
+      <button class="next-btn" id="nextBtn">
+        Next ♡
+      </button>
+
+    </div>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
